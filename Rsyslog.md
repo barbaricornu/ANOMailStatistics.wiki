@@ -1,5 +1,3 @@
-## Rsyslog
-
 **ANO TYPE LOG -- vi /etc/rsyslog.conf and add this lines**  
 * Add this template:  
 
