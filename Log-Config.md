@@ -5,6 +5,6 @@
      * The "ANO Log Format" is a [custom rsyslog template](https://github.com/andreidemian/ANOMailStatistics/wiki/Rsyslog) optimized for ANO Mail Statistics
   
   * Add your log location to "Log Path" like in the image below
-  * Add a Log Description, this is necessary for **PID creation**  
+  * Add a description to "Log Description", this is necessary for **PID CREATION**  
  
 ![screenshot](https://user-images.githubusercontent.com/17200386/31274576-1f331b8a-aa9c-11e7-9d03-119405b505fb.png)  
