@@ -1,11 +1,14 @@
 ## Installation Prerequisites and Requirements
 
- **Perl at least version v5.10.1**  
-    * perl-Parallel-ForkManager  
-    * perl-XML-Simple  
-    * perl-Data-Uniqid  
-    * perl-Mail-POP3Client  
+**6. ANO TYPE LOG -- vi /etc/rsyslog.conf and add this lines**  
+* Add this template:  
 
- **php at least version v5.3.3**  
-    * php-mysql  
-    * php-xml  
+```
+   template(name="FileFormat" type="string" option.sql="on" string="datetime=%timestamp:::date-mysql%, hostname=%HOSTNAME%, syslogtag=%syslogtag%%msg:::sp-if-no-1st-sp%%msg:::drop-last-lf%\n")
+```    
+
+* Apply the template to the mail log like this:  
+	
+```
+    mail.* -/var/log/mail;FileFormat
+```  
