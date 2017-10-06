@@ -1,3 +1,3 @@
 # Log Config
 
-1. **Click on Settings and Mail Log**
+**1. Click on Settings and Mail Log**  
