@@ -1,6 +1,6 @@
-## Installation Prerequisites and Requirements
+## Rsyslog
 
-**6. ANO TYPE LOG -- vi /etc/rsyslog.conf and add this lines**  
+**ANO TYPE LOG -- vi /etc/rsyslog.conf and add this lines**  
 * Add this template:  
 
 ```
