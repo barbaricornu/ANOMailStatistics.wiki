@@ -3,5 +3,5 @@
 -----------  
 
 * **ANO Mail Statistics Settings**  
-  * [Postfix Log Setup](https://github.com/andreidemian/ANOMailStatistics/wiki/postfix-log)  
+  * [Log Config](https://github.com/andreidemian/ANOMailStatistics/wiki/Log-Config)  
 -----------  
