@@ -2,7 +2,7 @@
 * Click on the add button
   * Select between "Default Log Format" and "ANO Log Format"
      * The "Default Log Format" is rsyslog default format for maillog
-     * The "ANO Log Format" is a custom rsyslog [template](https://github.com/andreidemian/ANOMailStatistics/wiki/Rsyslog) optimized for ANO Mail Statistics
+     * The "ANO Log Format" is a [custom rsyslog template](https://github.com/andreidemian/ANOMailStatistics/wiki/Rsyslog) optimized for ANO Mail Statistics
   
   * Add the log path to "Log Path"
  
