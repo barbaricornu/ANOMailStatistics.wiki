@@ -4,12 +4,14 @@
      * **"Default Log Format"** - This is rsyslog default format for maillog
      * **"ANO Log Format"** - This is a [custom rsyslog template](https://github.com/andreidemian/ANOMailStatistics/wiki/Rsyslog) optimized for ANO Mail Statistics
   
-  * **"Log Path"** - Add your log location to "Log Path" like in the image below
-  * **"Log Description"** - Add a description to "Log Description", this is necessary for **PID CREATION**  
-  * **"Number Of Iteration"** - Add a number of iterations to "Number Of Iteration" this option, inserts in databases after x numnber of lines parsed of the log
-  * **"Log Rotate"** - Select "Log Rotate" if you wish to rotate the log daily or weekly ( IMPORTANT: USE ANO LOG ROTATE AND DISABLE LINUX LOG ROTATE FOR "maillog")  
-  * Add a time to "Daily Rotate Time" from 0:00 - 23:59
-  * If you  
+  * **"Log Path"** - Add your postfix log path
+  * **"Log Description"** - Add a description for your log proccess, this is necessary for **PID CREATION**  
+  * **"Number Of Iteration"** - Specify the number of iterations until inserting to DataBase
+  * **"Log Rotate"** - Enable daily or weekly log rotate ( IMPORTANT: USE ANO LOG ROTATE AND DISABLE LINUX LOG ROTATE FOR POSTFIX LOG )    
+  * **"Daily Rotate Time"** - Add a time of day for log rotate ( 0:00 to 23:59 )   
+  * **"Weekly Rotate Day"** - Enable weekly rotate and specify the day of week
+     * To enable weekly set a number from 1 - 7 where 1 is Monday and 7 is Sunday
+     * To disable weekly set the value to 0
  
 
   
