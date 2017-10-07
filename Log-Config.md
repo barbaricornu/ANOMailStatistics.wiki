@@ -1,8 +1,8 @@
 **1. Click on Settings and Mail Log**  
 * Click on the add button
   * Select between "Default Log Format" and "ANO Log Format"
-     * **"Default Log Format"** - The "Default Log Format" is rsyslog default format for maillog
-     * **"ANO Log Format"** - The "ANO Log Format" is a [custom rsyslog template](https://github.com/andreidemian/ANOMailStatistics/wiki/Rsyslog) optimized for ANO Mail Statistics
+     * **"Default Log Format"** - This is rsyslog default format for maillog
+     * **"ANO Log Format"** - This is a [custom rsyslog template](https://github.com/andreidemian/ANOMailStatistics/wiki/Rsyslog) optimized for ANO Mail Statistics
   
   * **"Log Path"** - Add your log location to "Log Path" like in the image below
   * **"Log Description"** - Add a description to "Log Description", this is necessary for **PID CREATION**  
