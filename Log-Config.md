@@ -13,6 +13,7 @@
      * To enable weekly set a number from 1 - 7 where 1 is Monday and 7 is Sunday
      * To disable weekly set the value to 0
   * **"Del from DB records older then days"** - Delete logs older then x number of days from database
+  * **"Active"** - Check the box to enable the log config
   * **"Del Logs older then days"** - Delete postfix log files older then x number of days
  
 
