@@ -1,1 +1,1 @@
-**"Status"** -- The status tab shows if this service is online or offline
+**"Status"** -- The status tab shows if this service is **ONLINE** or **OFFLINE**
