@@ -4,4 +4,5 @@
 
 * **ANO Mail Statistics Settings**  
   * [Log Config](https://github.com/andreidemian/ANOMailStatistics/wiki/Log-Config)  
+  * [Bounce Mail Box](https://github.com/andreidemian/ANOMailStatistics/wiki/Log-Config)  
 -----------  
