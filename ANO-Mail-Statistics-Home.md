@@ -1,9 +1,0 @@
-* **Configs**  
-  * [Rsyslog](https://github.com/andreidemian/ANOMailStatistics/wiki/Rsyslog)  
------------  
-
-* **ANO Mail Statistics Settings**  
-  * [Log Config](https://github.com/andreidemian/ANOMailStatistics/wiki/Log-Config)  
-  * [Bounce Mail Box](https://github.com/andreidemian/ANOMailStatistics/wiki/Bounce-Mail-Box)  
-  * [SMTP IN/OUT](https://github.com/andreidemian/ANOMailStatistics/wiki/SMTP-IN-OUT)  
------------  
