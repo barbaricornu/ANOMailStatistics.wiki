@@ -6,5 +6,5 @@
   * [Log Config](https://github.com/andreidemian/ANOMailStatistics/wiki/Log-Config)  
   * [Bounce Mail Box](https://github.com/andreidemian/ANOMailStatistics/wiki/Bounce-Mail-Box)  
   * [SMTP IN/OUT](https://github.com/andreidemian/ANOMailStatistics/wiki/SMTP-IN-OUT)  
-  * [Domains](https://github.com/andreidemian/ANOMailStatistics/wiki/SMTP-IN-OUT)  
+  * [Domains](https://github.com/andreidemian/ANOMailStatistics/wiki/Domains)  
 -----------  
