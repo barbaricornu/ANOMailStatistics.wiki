@@ -20,11 +20,10 @@ postmulti -i postfix-secondary -G postfix -e
 postmulti -i postfix-secondary -e enable
 ```
 * **Assign separate IP address for each instance**
+```
   * vim /etc/postfix/main.cf 
-```
-inet_interfaces = localhost, 192.168.0.1 
-```
+    inet_interfaces = localhost, 192.168.0.1 
+
   * vim /etc/postfix-secondary/main.cf 
-```
-inet_interfaces = localhost, 192.168.0.2
+    inet_interfaces = localhost, 192.168.0.2
 ```
