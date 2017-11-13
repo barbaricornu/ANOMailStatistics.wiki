@@ -8,3 +8,6 @@
   * [SMTP IN/OUT](https://github.com/andreidemian/ANOMailStatistics/wiki/SMTP-IN-OUT)  
   * [Domains](https://github.com/andreidemian/ANOMailStatistics/wiki/Domains)  
 -----------  
+* **Postfix Configs** *
+  * [main.cf](https://github.com/andreidemian/ANOMailStatistics/wiki/main.cf)  
+-----------
