@@ -6,3 +6,9 @@ postmulti -e init
 * The above command will append the below lines in main.cf 
      multi_instance_wrapper = ${command_directory}/postmulti -p – multi_instance_enable = yes
 ```
+* **Create Secondary instance**
+```
+postmulti -I postfix-secondary -e create  
+OR  
+postmulti -i postfix-secondary -G postfix -e  
+```
