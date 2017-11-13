@@ -9,5 +9,6 @@
   * [Domains](https://github.com/andreidemian/ANOMailStatistics/wiki/Domains)  
 -----------  
 * **Postfix Configs** *
-  * [main.cf](https://github.com/andreidemian/ANOMailStatistics/wiki/main.cf)  
+  * [main.cf](https://github.com/andreidemian/ANOMailStatistics/wiki/main.cf) 
+  * [Multi Instances](https://github.com/andreidemian/ANOMailStatistics/wiki/Multi-Instances) 
 -----------
