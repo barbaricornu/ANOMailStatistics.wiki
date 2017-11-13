@@ -11,4 +11,7 @@ postmulti -e init
 postmulti -I postfix-secondary -e create  
 OR  
 postmulti -i postfix-secondary -G postfix -e  
+
+* This will add below line in mail.cf
+    multi_instance_directories = /etc/postfix-secondary
 ```
