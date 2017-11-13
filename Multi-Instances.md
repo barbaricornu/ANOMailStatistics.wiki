@@ -15,3 +15,7 @@ postmulti -i postfix-secondary -G postfix -e
 * This will add below line in mail.cf
     multi_instance_directories = /etc/postfix-secondary
 ```
+* **Enable the secondary instance.**
+```
+postmulti -i postfix-secondary -e enable
+```
