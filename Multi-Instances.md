@@ -27,3 +27,17 @@
   * vim /etc/postfix-secondary/main.cf 
     inet_interfaces = localhost, 192.168.0.2
 ```
+* **Restart Postfix to apply the changes.**
+```
+To remove an instance.
+
+postmulti -i instancename -p stop postmulti -i instancename -e disable postmulti -i instancename -e destroy
+
+To interact with particular instance with option -c
+
+postconf -c /etc/postfix-secondary -e “inet_interfaces = 192.168.01″
+
+Other useful commands.
+
+postmulti -i instancename -p start postmulti -i instancename -p stop postmulti -i instancename -p status
+```
