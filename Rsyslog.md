@@ -32,3 +32,12 @@ $Ruleset RSYSLOG_DefaultRuleset
 template(name="anoTemplate" type="string" string="timestamp=\"%timegenerated:::date-mysql%\", hostname=\"%HOSTNAME%\", syslogtag=\"%syslogtag%\", msg=\"%msg:::drop-last-lf%\" \n")
 
 ```
+
+* Client Config
+```
+### template
+template(name="anoTemplate" type="string" string="timestamp=\"%timegenerated:::date-mysql%\", hostname=\"%HOSTNAME%\", syslogtag=\"%syslogtag%\", msg=\"%msg:::drop-last-lf%\" \n")
+
+### Send to remote server
+mail.*  @@192.168.1.10:514;anoTemplate
+```
